@@ -1,0 +1,77 @@
+# Unity .gitignore
+# Kaynak: https://github.com/github/gitignore/blob/main/Unity.gitignore
+# Bu dosya Unity projesinin kök dizinine konmalıdır.
+
+# Unity oluşturulan/geçici klasörler
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.utmp/
+
+# Asset meta dosyaları yalnızca karşılık gelen asset de yok sayılıyorsa yok sayılmalı
+!/[Aa]ssets/**/*.meta
+
+# Asset Store Tools eklentisini yok saymak isterseniz aşağıdaki satırı açın
+# /[Aa]ssets/AssetStoreTools*
+
+# JetBrains Rider tarafından otomatik oluşturulan eklenti
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# Visual Studio / Rider önbellekleri
+.vs/
+.idea/
+.vscode/
+.gradle/
+
+# Otomatik oluşturulan çözüm ve proje dosyaları
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity tarafından oluşturulan meta dosyaları
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Çökme raporlarında oluşturulan dosya
+sysinfo.txt
+
+# Build çıktıları
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Crashlytics
+crashlytics-build.properties
+
+# Paketlenmiş Addressables
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+
+# Otomatik oluşturulan geçici Android assetleri
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
